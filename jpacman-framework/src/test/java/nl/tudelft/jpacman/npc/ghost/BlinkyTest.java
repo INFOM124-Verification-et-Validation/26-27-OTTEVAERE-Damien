@@ -313,13 +313,4 @@ public class BlinkyTest{
         Optional<Direction> d = blinky.nextAiMove();
         assertEquals(Optional.empty(), d);
     }
-    /**
-     * Test the behavior of path in patroll mode
-     */
-    @Test
-    void pathIsNullPatrollMode(){
-
-    }
-
-
 }
